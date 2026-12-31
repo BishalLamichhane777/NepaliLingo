@@ -2,6 +2,19 @@
 @import "./styles/tokens.css";
 
 @theme {
+  --color-brand-white: #FFFFFF;
+  --color-brand-mint: #E3FBD3;
+  --color-brand-green: #86E45A;
+  --color-brand-green-hover: #74D647;
+  --color-brand-deep: #0B2B20;
+  --color-brand-chat: #0B7A2E;
+  --color-brand-sage: #EAEFEC;
+  --color-brand-text: #111512;
+  --color-brand-muted: #4A544E;
+  --color-brand-border: #DCE4DF;
+  --color-brand-border-strong: #C2CEC7;
+
+  /* Parchi tokens preserved for /styleguide */
   --color-paper: #FAFBF7;
   --color-ink: #171C3A;
   --color-carbon: #2638A8;
@@ -9,7 +22,6 @@
   --color-marigold: #F2A900;
   --color-stamp: #C4233F;
   --color-confirmed: #1D7455;
-
   --color-ink-muted: rgba(23, 28, 58, 0.72);
   --color-rule: rgba(23, 28, 58, 0.16);
   --color-rule-strong: rgba(23, 28, 58, 0.36);
@@ -19,17 +31,19 @@
   --color-stamp-tint: rgba(196, 35, 63, 0.08);
   --color-confirmed-tint: rgba(29, 116, 85, 0.09);
 
-  --font-display: 'Anek Latin', 'Anek Devanagari', sans-serif;
-  --font-body: 'Mukta', sans-serif;
+  --font-sans: 'DM Sans', 'Mukta', sans-serif;
+  --font-display: 'DM Sans', 'Mukta', sans-serif;
+  --font-body: 'DM Sans', 'Mukta', sans-serif;
 }
 
 @layer base {
   html {
-    background-color: var(--color-paper);
-    color: var(--color-ink);
-    font-family: var(--font-body);
+    background-color: var(--color-white);
+    color: var(--color-text);
+    font-family: var(--font-sans);
     font-size: 16px;
     line-height: 1.5;
+    scroll-behavior: smooth;
     -webkit-font-smoothing: antialiased;
     text-rendering: optimizeLegibility;
   }
@@ -37,25 +51,18 @@
   body {
     margin: 0;
     min-height: 100vh;
-    background-color: var(--color-paper);
-    color: var(--color-ink);
+    background-color: var(--color-white);
+    color: var(--color-text);
     overflow-x: hidden;
   }
 
-  h1, h2, h3, h4 {
-    font-family: var(--font-display);
-    color: var(--color-ink);
-    letter-spacing: -0.015em;
-  }
-
-  /* Visible keyboard focus across all interactive elements */
   a:focus-visible,
   button:focus-visible,
   input:focus-visible,
   select:focus-visible,
   textarea:focus-visible,
   [tabindex]:focus-visible {
-    outline: 2px solid var(--color-carbon);
+    outline: 2px solid var(--color-chat-green);
     outline-offset: 2px;
   }
 
@@ -69,89 +76,18 @@
   }
 }
 
-/* Type contrast helpers for Anek Latin + Anek Devanagari */
-.type-display-wide {
-  font-family: var(--font-display);
-  font-weight: 800;
-  font-variation-settings: "wdth" 112;
-}
-
-.type-display-condensed {
-  font-family: var(--font-display);
-  font-weight: 600;
-  font-variation-settings: "wdth" 85;
-}
-
-.type-display-regular {
-  font-family: var(--font-display);
-  font-weight: 700;
-  font-variation-settings: "wdth" 100;
-}
-
 .tabular-price {
   font-variant-numeric: tabular-nums;
   font-feature-settings: "tnum" 1;
 }
 
-/* Ruled-line bill book rhythm */
-.ruled-rows > * + * {
-  border-top: 1px solid var(--color-rule);
+.saas-card {
+  background-color: var(--color-white);
+  border: 1px solid var(--color-border);
+  border-radius: 10px;
+  box-shadow: var(--shadow-card);
 }
 
-.ruled-paper {
-  background-image: repeating-linear-gradient(
-    to bottom,
-    transparent 0px,
-    transparent 31px,
-    var(--color-rule) 31px,
-    var(--color-rule) 32px
-  );
-}
-
-/* Perforated tear-off divider — crisp, no drop shadow */
-.perforation-line {
-  position: relative;
-  height: 12px;
-  width: 100%;
-  background-image: radial-gradient(circle, var(--color-rule-strong) 1.25px, transparent 1.25px);
-  background-size: 10px 12px;
-  background-position: 0 center;
-  background-repeat: repeat-x;
-}
-
-.perforation-edge-bottom {
-  position: relative;
-}
-.perforation-edge-bottom::after {
-  content: "";
-  position: absolute;
-  left: 0;
-  right: 0;
-  bottom: -6px;
-  height: 6px;
-  background-image: radial-gradient(circle at 5px 6px, var(--color-paper) 3.5px, transparent 3.6px);
-  background-size: 10px 6px;
-  background-repeat: repeat-x;
-}
-
-/* Rubber stamp motif */
-.parchi-stamp {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.375rem;
-  padding: 0.25rem 0.625rem;
-  border: 2px solid currentColor;
-  border-radius: 2px;
-  font-family: var(--font-display);
-  font-weight: 800;
-  font-variation-settings: "wdth" 92;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
-  line-height: 1.1;
-  box-shadow: inset 0 0 0 1px currentColor;
-}
-
-/* Minimum 44px touch target helper */
 .touch-target {
   min-height: 44px;
   min-width: 44px;

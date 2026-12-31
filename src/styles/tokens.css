@@ -1,5 +1,24 @@
 :root {
-  /* Core "The Parchi" palette */
+  /* Clean Green SaaS Palette */
+  --color-white: #FFFFFF;
+  --color-mint: #E3FBD3;
+  --color-bright-green: #86E45A;
+  --color-bright-green-hover: #74D647;
+  --color-deep-green: #0B2B20;
+  --color-chat-green: #0B7A2E;
+  --color-sage: #EAEFEC;
+  --color-text: #111512;
+  --color-text-muted: #4A544E;
+  --color-border: #DCE4DF;
+  --color-border-strong: #C2CEC7;
+
+  /* Soft SaaS card shadow */
+  --shadow-card: 0 1px 3px rgba(17, 21, 18, 0.05), 0 6px 18px rgba(17, 21, 18, 0.04);
+
+  /* Fonts */
+  --font-sans: 'DM Sans', 'Mukta', sans-serif;
+
+  /* Legacy Parchi tokens preserved for /styleguide */
   --color-paper: #FAFBF7;
   --color-ink: #171C3A;
   --color-carbon: #2638A8;
@@ -7,8 +26,6 @@
   --color-marigold: #F2A900;
   --color-stamp: #C4233F;
   --color-confirmed: #1D7455;
-
-  /* Derived rules and tints (strictly from core palette) */
   --color-ink-muted: rgba(23, 28, 58, 0.72);
   --color-rule: rgba(23, 28, 58, 0.16);
   --color-rule-strong: rgba(23, 28, 58, 0.36);
@@ -17,12 +34,4 @@
   --color-marigold-tint: rgba(242, 169, 0, 0.16);
   --color-stamp-tint: rgba(196, 35, 63, 0.08);
   --color-confirmed-tint: rgba(29, 116, 85, 0.09);
-
-  /* Typography */
-  --font-display: 'Anek Latin', 'Anek Devanagari', sans-serif;
-  --font-body: 'Mukta', sans-serif;
-
-  /* Geometry — square or barely rounded, no drop shadows */
-  --radius-parchi: 2px;
-  --radius-none: 0px;
 }

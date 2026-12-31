@@ -1,0 +1,28 @@
+:root {
+  /* Core "The Parchi" palette */
+  --color-paper: #FAFBF7;
+  --color-ink: #171C3A;
+  --color-carbon: #2638A8;
+  --color-duplicate: #F7CBD5;
+  --color-marigold: #F2A900;
+  --color-stamp: #C4233F;
+  --color-confirmed: #1D7455;
+
+  /* Derived rules and tints (strictly from core palette) */
+  --color-ink-muted: rgba(23, 28, 58, 0.72);
+  --color-rule: rgba(23, 28, 58, 0.16);
+  --color-rule-strong: rgba(23, 28, 58, 0.36);
+  --color-carbon-tint: rgba(38, 56, 168, 0.06);
+  --color-duplicate-tint: rgba(247, 203, 213, 0.45);
+  --color-marigold-tint: rgba(242, 169, 0, 0.16);
+  --color-stamp-tint: rgba(196, 35, 63, 0.08);
+  --color-confirmed-tint: rgba(29, 116, 85, 0.09);
+
+  /* Typography */
+  --font-display: 'Anek Latin', 'Anek Devanagari', sans-serif;
+  --font-body: 'Mukta', sans-serif;
+
+  /* Geometry — square or barely rounded, no drop shadows */
+  --radius-parchi: 2px;
+  --radius-none: 0px;
+}

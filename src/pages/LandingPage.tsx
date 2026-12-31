@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { LandingNavbar } from '../components/landing/LandingNavbar';
 import { HeroSection } from '../components/landing/HeroSection';
+import { ChannelsSection } from '../components/landing/ChannelsSection';
 import { PlateSection } from '../components/landing/PlateSection';
 import { ShopTabsSection } from '../components/landing/ShopTabsSection';
 import { FeaturesGridSection } from '../components/landing/FeaturesGridSection';
@@ -20,6 +21,7 @@ export function LandingPage() {
       <main id="main-content">
         <HeroSection />
         <PlateSection />
+        <ChannelsSection />
         <ShopTabsSection
           activeTabId={activeShopTab}
           onTabChange={setActiveShopTab}

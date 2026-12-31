@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="80" fill="#F2F2F2"/>
+  <rect x="48" y="130" width="416" height="300" rx="8" fill="#F2F2F2" stroke="#E0E0E0" stroke-width="4"/>
+  <!-- envelope sides -->
+  <polygon points="48,130 256,295 464,130" fill="#D44638"/>
+  <rect x="48" y="130" width="416" height="252" rx="0" fill="none"/>
+  <!-- flap shadows -->
+  <polygon points="48,130 48,382 180,256" fill="#C5312A"/>
+  <polygon points="464,130 464,382 332,256" fill="#C5312A"/>
+  <!-- red flap top -->
+  <polygon points="48,130 256,295 464,130 464,138 256,303 48,138" fill="#D44638"/>
+</svg>

@@ -32,15 +32,15 @@
   --color-confirmed-tint: rgba(29, 116, 85, 0.09);
 
   --font-sans: 'DM Sans', 'Mukta', sans-serif;
-  --font-display: 'DM Sans', 'Mukta', sans-serif;
-  --font-body: 'DM Sans', 'Mukta', sans-serif;
+  --font-display: 'Plus Jakarta Sans', 'Mukta', sans-serif;
+  --font-body: 'Inter', 'Mukta', sans-serif;
 }
 
 @layer base {
   html {
     background-color: var(--color-white);
     color: var(--color-text);
-    font-family: var(--font-sans);
+    font-family: var(--font-body);
     font-size: 16px;
     line-height: 1.5;
     scroll-behavior: smooth;
@@ -54,6 +54,18 @@
     background-color: var(--color-white);
     color: var(--color-text);
     overflow-x: hidden;
+  }
+
+  /* Headings use Plus Jakarta Sans (display role) */
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+  }
+
+  /* Nav, buttons, labels, badges, inputs use DM Sans (UI role) */
+  button, input, select, textarea, label,
+  nav, [role="navigation"],
+  .font-ui {
+    font-family: var(--font-ui);
   }
 
   a:focus-visible,
@@ -91,4 +103,19 @@
 .touch-target {
   min-height: 44px;
   min-width: 44px;
+}
+
+/* Navbar dropdown entrance */
+@keyframes nav-dropdown-in {
+  from { opacity: 0; transform: translateX(-50%) scale(0.96); }
+  to   { opacity: 1; transform: translateX(-50%) scale(1); }
+}
+.nav-dropdown-enter {
+  animation: nav-dropdown-in 150ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+/* Channels hub center ring pulse */
+@keyframes hub-ring {
+  0%, 100% { opacity: 0.5; transform: scale(1); }
+  50%       { opacity: 0;   transform: scale(1.18); }
 }

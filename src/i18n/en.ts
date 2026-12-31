@@ -357,6 +357,17 @@ export const en = {
       dataDeletion: 'Data Deletion',
       copyright: '© 2026 NepaliLingo. Frontend preview.',
     },
+    channels: {
+      heading: 'All your DMs, one place',
+      subtitle: 'Connect your Instagram and Facebook pages. NepaliLingo handles every buyer conversation automatically.',
+      channels: [
+        { id: 'instagram', label: 'Instagram' },
+        { id: 'messenger', label: 'Messenger' },
+        { id: 'whatsapp', label: 'WhatsApp' },
+        { id: 'facebook', label: 'Facebook' },
+      ],
+      center: 'NepaliLingo',
+    },
     legal: {
       notice: 'Draft placeholder — requires legal review before launch.',
       privacyTitle: 'Privacy Policy',

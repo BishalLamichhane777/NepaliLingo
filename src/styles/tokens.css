@@ -15,8 +15,11 @@
   /* Soft SaaS card shadow */
   --shadow-card: 0 1px 3px rgba(17, 21, 18, 0.05), 0 6px 18px rgba(17, 21, 18, 0.04);
 
-  /* Fonts */
-  --font-sans: 'DM Sans', 'Mukta', sans-serif;
+  /* Fonts — three-role system */
+  --font-display: 'Plus Jakarta Sans', 'Mukta', sans-serif;   /* headings */
+  --font-ui:      'DM Sans', 'Mukta', sans-serif;             /* nav, labels, UI controls */
+  --font-body:    'Inter', 'Mukta', sans-serif;               /* body prose */
+  --font-sans:    'DM Sans', 'Mukta', sans-serif;             /* Tailwind default fallback */
 
   /* Legacy Parchi tokens preserved for /styleguide */
   --color-paper: #FAFBF7;

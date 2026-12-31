@@ -27,7 +27,7 @@ export function PlateSection() {
         <div className="grid grid-cols-1 items-start gap-8 lg:grid-cols-12 lg:gap-12">
           {/* Left Sticky/Top Copy */}
           <div className="lg:col-span-5 lg:sticky lg:top-24">
-            <h2 className="text-2xl font-bold tracking-tight text-brand-text sm:text-3xl sm:leading-tight">
+            <h2 className="text-[36px] font-bold leading-[1.1] tracking-tight text-brand-text sm:text-[48px]">
               {p.heading}
             </h2>
             <div className="mt-6">

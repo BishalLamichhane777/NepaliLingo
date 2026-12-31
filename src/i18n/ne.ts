@@ -23,7 +23,7 @@ export const ne = {
     hero: {
       pill1: 'नेपाली बिक्रेताका लागि निर्मित',
       pill2: 'Instagram + Messenger',
-      title: 'व्यस्त हुँदा पनि तपाईँको DM लाई अर्डरमा बदल्नुहोस्',
+      title: 'व्यस्त हुँदा पनि तपाईँको DM लाई\nअर्डरमा बदल्नुहोस्',
       subtitle:
         'NepaliLingo ले ग्राहकलाई रोमन नेपालीमा जवाफ दिन्छ, डेलिभरी ठेगाना लिन्छ, भुक्तानी स्क्रिनसट जाँचका लागि चिन्ह लगाउँछ र चाहेको बेला तपाईँ आफैँले च्याट सम्हाल्न सक्नुहुन्छ।',
       primaryCta: 'डेमो बुक गर्नुहोस्',
@@ -340,6 +340,17 @@ export const ne = {
       successDesc:
         'धन्यवाद! यो फ्रन्टएन्ड पूर्वावलोकन हो — वास्तविक पाइलटमा हाम्रो टोलीले एक कार्यदिनभित्र सम्पर्क गर्नेछ।',
       sendAnother: 'अर्को अनुरोध पठाउनुहोस्',
+    },
+    channels: {
+      heading: 'सबै DM, एकै ठाउँमा',
+      subtitle: 'Instagram र Facebook पेज जोड्नुहोस्। NepaliLingo हर खरिदारसँगको कुराकानी स्वचालित रूपमा सम्हाल्छ।',
+      channels: [
+        { id: 'instagram', label: 'Instagram' },
+        { id: 'messenger', label: 'Messenger' },
+        { id: 'whatsapp', label: 'WhatsApp' },
+        { id: 'facebook', label: 'Facebook' },
+      ],
+      center: 'NepaliLingo',
     },
     footer: {
       tagline: 'नेपाली Instagram र Facebook बिक्रेताका लागि DM अर्डर डेस्क।',

@@ -11,7 +11,7 @@ export function FaqSection() {
     <section className="bg-brand-sage py-14 sm:py-20">
       <div className="mx-auto max-w-[1140px] px-4 sm:px-6">
         <div className="mx-auto max-w-2xl text-center">
-          <h2 className="text-2xl font-bold tracking-tight text-brand-text sm:text-4xl">
+          <h2 className="text-[36px] font-bold leading-[1.1] tracking-tight text-brand-text sm:text-[48px]">
             {faq.heading}
           </h2>
         </div>

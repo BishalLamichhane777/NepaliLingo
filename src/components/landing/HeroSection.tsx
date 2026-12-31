@@ -29,10 +29,10 @@ export function HeroSection() {
   const total = itemPrice + deliveryPrice;
 
   return (
-    <section id="top" className="bg-white pt-10 pb-14 sm:pt-14 sm:pb-20">
+    <section id="top" className="bg-white pt-28 pb-14 sm:pt-32 sm:pb-20">
       <div className="mx-auto max-w-[1140px] px-4 sm:px-6">
         {/* Centered Header */}
-        <div className="mx-auto max-w-3xl text-center">
+        <div className="mx-auto max-w-5xl text-center">
           <div className="flex flex-wrap items-center justify-center gap-2">
             <span className="inline-flex items-center rounded-full bg-brand-mint px-3.5 py-1 text-xs font-semibold text-brand-text">
               {h.pill1}
@@ -42,7 +42,7 @@ export function HeroSection() {
             </span>
           </div>
 
-          <h1 className="mt-5 text-3xl font-bold tracking-tight text-brand-text sm:text-5xl sm:leading-[1.12]">
+          <h1 className="mt-5 text-[34px] font-bold leading-[1.08] tracking-tight text-brand-text sm:text-[72px]">
             {h.title}
           </h1>
 

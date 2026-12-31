@@ -68,7 +68,7 @@ export function ContactSection() {
           <div className="grid grid-cols-1 items-start gap-8 lg:grid-cols-12 lg:gap-10">
             {/* Left Heading */}
             <div className="text-white lg:col-span-5">
-              <h2 className="text-2xl font-bold tracking-tight sm:text-4xl sm:leading-tight">
+              <h2 className="text-[36px] font-bold leading-[1.1] tracking-tight sm:text-[48px]">
                 {c.heading}
               </h2>
               <p className="mt-4 text-sm leading-relaxed text-white/80 sm:text-base">

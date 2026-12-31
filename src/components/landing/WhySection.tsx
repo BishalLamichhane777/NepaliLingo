@@ -21,7 +21,7 @@ export function WhySection() {
           </div>
 
           <div className="lg:col-span-6">
-            <h2 className="text-2xl font-bold tracking-tight text-brand-text sm:text-4xl">
+            <h2 className="text-[36px] font-bold leading-[1.1] tracking-tight text-brand-text sm:text-[48px]">
               {why.heading}
             </h2>
             <ul className="mt-6 space-y-3.5">

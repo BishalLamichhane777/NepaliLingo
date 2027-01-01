@@ -11,16 +11,16 @@ React, Vite, TypeScript, Tailwind CSS, React Router, TanStack Query,
 Mock Service Worker for the API. Frontend only. Do not build a backend.
 
 ## Design
-- Clean, light, green SaaS style with generous white space.
-- Colors as tokens: white #FFFFFF, mint #E3FBD3, bright green #86E45A,
-  deep green #0B2B20, chat green #0B7A2E, sage #EAEFEC, text #111512.
-- Dark text on bright green, never white.
-- Status colors in the dashboard: amber for needs attention, red for
-  warnings, green for confirmed. Always pair color with a text label.
-- Fonts: DM Sans, with Mukta for Devanagari.
-- White cards, small radius, thin border, very soft shadow. Rounded card
-  grids are fine. Icons from lucide-react.
-- The dashboard is calm and fast, with no decorative animation.
+- Calm bluish style: soft cobalt blue blending into teal.
+- Tokens: white #FFFFFF, page tint #F5F8FC, mist blue #EAF1FA,
+  aqua tint #E4F6F5, blue #2F5FD0, teal #0F7C8C, navy #0E1F3D,
+  light aqua #7FE0D4, text #101828, muted #4A5568, border #DCE5F0.
+- Primary gradient: 135deg, #2F5FD0 to #0F7C8C, with white text.
+- Use the gradient only on main buttons, the chat header and one or two
+  highlights. Light aqua is for accents on navy.
+- Dashboard status colors stay amber, red and green, with text labels.
+- Fonts: as currently used, with Mukta for Devanagari.
+- Spacing uses only 8, 16, 24, 32, 48, 64 and 96px.
 
 ## Code and behavior
 - Design at 360px width first, then scale up.

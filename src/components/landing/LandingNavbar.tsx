@@ -104,19 +104,19 @@ export function LandingNavbar({ onSelectShopTab }: LandingNavbarProps) {
         onMouseLeave={() => setIsNavHovered(false)}
         className={[
           'pointer-events-auto relative w-full flex flex-col rounded-[9999px]',
-          'border border-brand-border bg-white/95 backdrop-blur-xl',
+          'border border-line bg-white/95 backdrop-blur-xl',
           'transition-[max-width,box-shadow,padding] duration-[360ms] ease-[cubic-bezier(0.22,1,0.36,1)] will-change-[max-width]',
           // Mobile: allow grow for the drawer (rounded-3xl when open)
           mobileOpen ? 'rounded-3xl' : 'rounded-full',
           isCompact
-            ? 'max-w-4xl shadow-[0_14px_44px_rgba(11,43,32,0.18)]'
-            : 'max-w-6xl shadow-[0_12px_36px_rgba(11,43,32,0.10)]',
+            ? 'max-w-4xl shadow-[0_14px_44px_rgba(14,31,61,0.16)]'
+            : 'max-w-6xl shadow-[0_12px_36px_rgba(14,31,61,0.10)]',
         ].join(' ')}
       >
-        {/* Mint glow blobs (purely decorative) */}
+        {/* Soft aqua/mist glow blobs (purely decorative) */}
         <span aria-hidden="true" className="pointer-events-none absolute inset-0 rounded-[inherit] overflow-hidden">
-          <span className="absolute -left-8 -bottom-10 w-28 h-28 rounded-full bg-brand-green/20 blur-2xl" />
-          <span className="absolute -right-8 -top-10 w-32 h-28 rounded-full bg-brand-mint/60 blur-2xl" />
+          <span className="absolute -left-8 -bottom-10 w-28 h-28 rounded-full bg-surface-aqua/70 blur-2xl" />
+          <span className="absolute -right-8 -top-10 w-32 h-28 rounded-full bg-surface-mist/80 blur-2xl" />
         </span>
 
         {/* ── Top bar (always visible) ──────────────────────────── */}
@@ -130,11 +130,11 @@ export function LandingNavbar({ onSelectShopTab }: LandingNavbarProps) {
           {/* Logo */}
           <a
             href="#top"
-            className="relative z-10 inline-flex shrink-0 items-center gap-2 font-bold text-brand-text hover:opacity-90 transition-opacity"
+            className="relative z-10 inline-flex shrink-0 items-center gap-2 font-bold text-ink-primary hover:opacity-90 transition-opacity"
           >
             <span
               className={[
-                'inline-flex items-center justify-center rounded-full bg-brand-chat text-white',
+                'bg-primary-gradient inline-flex items-center justify-center rounded-full text-white',
                 'transition-all duration-[360ms] ease-[cubic-bezier(0.22,1,0.36,1)]',
                 isCompact ? 'h-7 w-7' : 'h-9 w-9',
               ].join(' ')}
@@ -161,21 +161,21 @@ export function LandingNavbar({ onSelectShopTab }: LandingNavbarProps) {
           <nav
             aria-label="Primary"
             className={[
-              'relative z-10 hidden lg:flex items-center font-medium text-brand-text',
+              'relative z-10 hidden lg:flex items-center font-medium text-ink-primary',
               'transition-[gap,font-size] duration-[360ms] ease-[cubic-bezier(0.22,1,0.36,1)]',
               isCompact ? 'gap-4 text-[13px]' : 'gap-5 text-sm',
             ].join(' ')}
           >
             <a
               href="#top"
-              className="relative py-1 hover:text-brand-chat transition-colors whitespace-nowrap"
+              className="relative py-1 hover:text-primary transition-colors whitespace-nowrap"
             >
               {t.nav.home}
             </a>
 
             <a
               href="#how-it-works"
-              className="relative py-1 hover:text-brand-chat transition-colors whitespace-nowrap"
+              className="relative py-1 hover:text-primary transition-colors whitespace-nowrap"
             >
               {t.nav.howItWorks}
             </a>
@@ -192,7 +192,7 @@ export function LandingNavbar({ onSelectShopTab }: LandingNavbarProps) {
                 onClick={() => setDropdownOpen((o) => !o)}
                 aria-expanded={dropdownOpen}
                 aria-haspopup="menu"
-                className="relative py-1 inline-flex items-center gap-1 hover:text-brand-chat transition-colors cursor-pointer whitespace-nowrap"
+                className="relative py-1 inline-flex items-center gap-1 hover:text-primary transition-colors cursor-pointer whitespace-nowrap"
               >
                 {t.nav.whoItsFor}
                 <ChevronDown
@@ -208,7 +208,7 @@ export function LandingNavbar({ onSelectShopTab }: LandingNavbarProps) {
               {dropdownOpen && (
                 <div
                   role="menu"
-                  className="absolute left-1/2 -translate-x-1/2 top-full mt-3 w-56 rounded-2xl border border-brand-border bg-white/98 backdrop-blur-xl shadow-[0_18px_45px_rgba(11,43,32,0.14)] p-1.5 z-50 nav-dropdown-enter"
+                  className="absolute left-1/2 -translate-x-1/2 top-full mt-3 w-56 rounded-2xl border border-line bg-white/98 backdrop-blur-xl shadow-[0_18px_45px_rgba(14,31,61,0.14)] p-1.5 z-50 nav-dropdown-enter"
                 >
                   {shopTabs.map((item) => (
                     <button
@@ -216,7 +216,7 @@ export function LandingNavbar({ onSelectShopTab }: LandingNavbarProps) {
                       type="button"
                       role="menuitem"
                       onClick={() => handleShopClick(item.id)}
-                      className="flex w-full items-center rounded-xl px-3 py-2.5 text-left text-sm font-medium text-brand-text hover:bg-brand-mint/70 transition-colors cursor-pointer"
+                      className="flex w-full items-center rounded-xl px-3 py-2.5 text-left text-sm font-medium text-ink-primary hover:bg-surface-aqua/70 transition-colors cursor-pointer"
                     >
                       {item.label}
                     </button>
@@ -227,19 +227,19 @@ export function LandingNavbar({ onSelectShopTab }: LandingNavbarProps) {
 
             <a
               href="#contact"
-              className="relative py-1 hover:text-brand-chat transition-colors whitespace-nowrap"
+              className="relative py-1 hover:text-primary transition-colors whitespace-nowrap"
             >
               {t.nav.contact}
             </a>
           </nav>
 
           {/* ── Desktop right actions ─────────────────────────── */}
-          <div className="relative z-10 hidden lg:flex items-center gap-2 shrink-0 pl-3 border-l border-brand-border">
+          <div className="relative z-10 hidden lg:flex items-center gap-2 shrink-0 pl-3 border-l border-line">
             {/* Language toggle */}
             <div
               role="group"
               aria-label={t.nav.langLabel}
-              className="inline-flex rounded-full border border-brand-border-strong bg-white/80 p-0.5"
+              className="inline-flex rounded-full border border-line-strong bg-white/80 p-0.5"
             >
               <button
                 type="button"
@@ -249,8 +249,8 @@ export function LandingNavbar({ onSelectShopTab }: LandingNavbarProps) {
                   'rounded-full px-2.5 text-xs font-semibold cursor-pointer transition-all duration-[360ms] ease-[cubic-bezier(0.22,1,0.36,1)]',
                   isCompact ? 'min-h-[28px]' : 'min-h-[34px]',
                   locale === 'en'
-                    ? 'bg-brand-deep text-white'
-                    : 'text-brand-text hover:bg-brand-mint/60',
+                    ? 'bg-surface-dark text-white'
+                    : 'text-ink-primary hover:bg-surface-mist',
                 ].join(' ')}
               >
                 EN
@@ -263,8 +263,8 @@ export function LandingNavbar({ onSelectShopTab }: LandingNavbarProps) {
                   'rounded-full px-2.5 text-xs font-semibold cursor-pointer transition-all duration-[360ms] ease-[cubic-bezier(0.22,1,0.36,1)]',
                   isCompact ? 'min-h-[28px]' : 'min-h-[34px]',
                   locale === 'ne'
-                    ? 'bg-brand-deep text-white'
-                    : 'text-brand-text hover:bg-brand-mint/60',
+                    ? 'bg-surface-dark text-white'
+                    : 'text-ink-primary hover:bg-surface-mist',
                 ].join(' ')}
               >
                 ने
@@ -274,7 +274,7 @@ export function LandingNavbar({ onSelectShopTab }: LandingNavbarProps) {
             <Link
               to="/app"
               className={[
-                'inline-flex items-center justify-center rounded-full border border-brand-border-strong bg-white font-semibold text-brand-text hover:bg-brand-sage whitespace-nowrap',
+                'inline-flex items-center justify-center rounded-full border border-line-strong bg-white font-semibold text-ink-primary hover:bg-surface-tint whitespace-nowrap',
                 'transition-[padding,font-size,min-height] duration-[360ms] ease-[cubic-bezier(0.22,1,0.36,1)]',
                 isCompact ? 'px-4 py-1.5 text-xs' : 'px-5 py-2.5 text-sm',
               ].join(' ')}
@@ -285,7 +285,7 @@ export function LandingNavbar({ onSelectShopTab }: LandingNavbarProps) {
             <a
               href="#contact"
               className={[
-                'inline-flex items-center justify-center rounded-full bg-brand-green font-semibold text-brand-text hover:bg-brand-green-hover whitespace-nowrap',
+                'bg-primary-gradient inline-flex items-center justify-center rounded-full font-semibold text-white hover:opacity-95 whitespace-nowrap',
                 'transition-[padding,font-size] duration-[360ms] ease-[cubic-bezier(0.22,1,0.36,1)]',
                 isCompact ? 'px-4 py-1.5 text-xs' : 'px-5 py-2.5 text-sm',
               ].join(' ')}
@@ -300,7 +300,7 @@ export function LandingNavbar({ onSelectShopTab }: LandingNavbarProps) {
               type="button"
               onClick={() => setLocale(locale === 'en' ? 'ne' : 'en')}
               className={[
-                'inline-flex items-center justify-center rounded-full border border-brand-border-strong bg-white/80 px-2.5 text-xs font-bold text-brand-text cursor-pointer',
+                'inline-flex items-center justify-center rounded-full border border-line-strong bg-white/80 px-2.5 text-xs font-bold text-ink-primary cursor-pointer',
                 'transition-all duration-[360ms] ease-[cubic-bezier(0.22,1,0.36,1)]',
                 isCompact ? 'min-h-[32px]' : 'min-h-[40px]',
               ].join(' ')}
@@ -315,7 +315,7 @@ export function LandingNavbar({ onSelectShopTab }: LandingNavbarProps) {
               aria-label={mobileOpen ? t.nav.menuClose : t.nav.menuOpen}
               onClick={() => setMobileOpen((o) => !o)}
               className={[
-                'inline-flex items-center justify-center rounded-full border border-brand-border-strong bg-white text-brand-text cursor-pointer',
+                'inline-flex items-center justify-center rounded-full border border-line-strong bg-white text-ink-primary cursor-pointer',
                 'transition-all duration-[360ms] ease-[cubic-bezier(0.22,1,0.36,1)]',
                 isCompact ? 'min-h-[32px] px-2.5' : 'min-h-[40px] px-2.5',
               ].join(' ')}
@@ -331,50 +331,50 @@ export function LandingNavbar({ onSelectShopTab }: LandingNavbarProps) {
 
         {/* ── Mobile drawer ─────────────────────────────────────── */}
         {mobileOpen && (
-          <div className="relative z-10 border-t border-brand-border mx-4 pb-4 pt-3 lg:hidden">
+          <div className="relative z-10 border-t border-line mx-4 pb-4 pt-3 lg:hidden">
             <nav aria-label="Mobile" className="flex flex-col gap-0.5">
               <a
                 href="#top"
                 onClick={() => setMobileOpen(false)}
-                className="flex items-center rounded-xl px-3 min-h-[44px] text-sm font-medium text-brand-text hover:bg-brand-mint/50 transition-colors"
+                className="flex items-center rounded-xl px-3 min-h-[44px] text-sm font-medium text-ink-primary hover:bg-surface-aqua/70 transition-colors"
               >
                 {t.nav.home}
               </a>
               <a
                 href="#how-it-works"
                 onClick={() => setMobileOpen(false)}
-                className="flex items-center rounded-xl px-3 min-h-[44px] text-sm font-medium text-brand-text hover:bg-brand-mint/50 transition-colors"
+                className="flex items-center rounded-xl px-3 min-h-[44px] text-sm font-medium text-ink-primary hover:bg-surface-aqua/70 transition-colors"
               >
                 {t.nav.howItWorks}
               </a>
               <a
-                href="#who-its-for"
+                href="#see-it-work"
                 onClick={() => setMobileOpen(false)}
-                className="flex items-center rounded-xl px-3 min-h-[44px] text-sm font-medium text-brand-text hover:bg-brand-mint/50 transition-colors"
+                className="flex items-center rounded-xl px-3 min-h-[44px] text-sm font-medium text-ink-primary hover:bg-surface-aqua/70 transition-colors"
               >
                 {t.nav.whoItsFor}
               </a>
               <a
                 href="#contact"
                 onClick={() => setMobileOpen(false)}
-                className="flex items-center rounded-xl px-3 min-h-[44px] text-sm font-medium text-brand-text hover:bg-brand-mint/50 transition-colors"
+                className="flex items-center rounded-xl px-3 min-h-[44px] text-sm font-medium text-ink-primary hover:bg-surface-aqua/70 transition-colors"
               >
                 {t.nav.contact}
               </a>
             </nav>
 
-            <div className="mt-3 grid grid-cols-2 gap-2 border-t border-brand-border pt-3">
+            <div className="mt-3 grid grid-cols-2 gap-2 border-t border-line pt-3">
               <Link
                 to="/app"
                 onClick={() => setMobileOpen(false)}
-                className="inline-flex items-center justify-center rounded-full border border-brand-border-strong bg-white px-3 min-h-[44px] text-sm font-semibold text-brand-text"
+                className="inline-flex items-center justify-center rounded-full border border-line-strong bg-white px-3 min-h-[44px] text-sm font-semibold text-ink-primary"
               >
                 {t.nav.login}
               </Link>
               <a
                 href="#contact"
                 onClick={() => setMobileOpen(false)}
-                className="inline-flex items-center justify-center rounded-full bg-brand-green px-3 min-h-[44px] text-sm font-semibold text-brand-text"
+                className="bg-primary-gradient inline-flex items-center justify-center rounded-full px-3 min-h-[44px] text-sm font-semibold text-white"
               >
                 {t.nav.bookDemo}
               </a>

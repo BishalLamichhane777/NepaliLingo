@@ -1,25 +1,34 @@
 :root {
-  /* Clean Green SaaS Palette */
-  --color-white: #FFFFFF;
-  --color-mint: #E3FBD3;
-  --color-bright-green: #86E45A;
-  --color-bright-green-hover: #74D647;
-  --color-deep-green: #0B2B20;
-  --color-chat-green: #0B7A2E;
-  --color-sage: #EAEFEC;
-  --color-text: #111512;
-  --color-text-muted: #4A544E;
-  --color-border: #DCE4DF;
-  --color-border-strong: #C2CEC7;
+  /* Calm Bluish-Teal Role Tokens */
+  --color-surface: #FFFFFF;
+  --color-surface-tint: #F5F8FC;
+  --color-surface-mist: #EAF1FA;
+  --color-surface-aqua: #E4F6F5;
+  --color-surface-dark: #0E1F3D;
+
+  --color-primary: #2F5FD0;
+  --color-primary-end: #0F7C8C;
+  --gradient-primary: linear-gradient(135deg, #2F5FD0 0%, #0F7C8C 100%);
+  --color-accent: #7FE0D4;
+
+  --color-text: #101828;
+  --color-text-muted: #4A5568;
+  --color-border: #DCE5F0;
+  --color-border-strong: #C2D0E3;
+
+  /* Status tokens (green reserved exclusively for confirmed status) */
+  --color-status-confirmed: #1D7455;
+  --color-status-confirmed-tint: rgba(29, 116, 85, 0.1);
+  --color-status-attention: #D97706;
+  --color-status-attention-tint: #FEF3C7;
+  --color-status-warning: #B91C1C;
+  --color-status-warning-tint: #FEF2F2;
 
   /* Soft SaaS card shadow */
-  --shadow-card: 0 1px 3px rgba(17, 21, 18, 0.05), 0 6px 18px rgba(17, 21, 18, 0.04);
+  --shadow-card: 0 1px 3px rgba(16, 24, 40, 0.05), 0 6px 18px rgba(16, 24, 40, 0.04);
 
-  /* Fonts — three-role system */
-  --font-display: 'Plus Jakarta Sans', 'Mukta', sans-serif;   /* headings */
-  --font-ui:      'DM Sans', 'Mukta', sans-serif;             /* nav, labels, UI controls */
-  --font-body:    'Inter', 'Mukta', sans-serif;               /* body prose */
-  --font-sans:    'DM Sans', 'Mukta', sans-serif;             /* Tailwind default fallback */
+  /* Fonts */
+  --font-sans: 'DM Sans', 'Mukta', sans-serif;
 
   /* Legacy Parchi tokens preserved for /styleguide */
   --color-paper: #FAFBF7;

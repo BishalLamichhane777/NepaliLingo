@@ -25,18 +25,18 @@ export const en = {
       pill2: 'Instagram + Messenger',
       title: "Turn your DMs into orders, even while you're busy",
       subtitle:
-        'NepaliLingo replies to buyers in Romanized Nepali, collects delivery details, flags payment screenshots for your review, and lets you take over any chat.',
+        'Replies in Romanized Nepali, fills the order slip, and flags payment screenshots for your review.',
       primaryCta: 'Book a demo',
       secondaryCta: 'Try the demo chat',
+      secondaryLink: 'See how it works',
       caption: 'Replies in Romanized Nepali, Devanagari and English',
-      demoBadge: 'Interactive demo · Sample prices',
+      demoBadge: 'Demo · Sample prices',
       chatHeaderTitle: 'Patan Knitwear',
-      chatHeaderSub: 'Instagram DM · Auto-reply active',
-      replay: 'Reset demo',
-      billTitle: 'Order Draft (Sample)',
-      billEmpty: 'Tap a buyer message below to see the reply and order bill fill in.',
+      chatHeaderSub: 'Instagram DM · Auto-reply',
+      replay: 'Reset',
+      billTitle: 'Order Slip (Sample)',
       billItemLabel: 'Item',
-      billSizeLabel: 'Variant',
+      billSizeLabel: 'Size',
       billDeliveryLabel: 'Delivery',
       billTotalLabel: 'Total',
       billStatusReady: 'Ready for payment check',
@@ -45,11 +45,11 @@ export const en = {
           id: 'price',
           buyer: 'Yo jacket ko price kati ho? Balkumari delivery kati?',
           reply:
-            'Namaste! Yo puffer jacket ko price Rs. 2,450 ho. Balkumari (Outside Ring Road) delivery Rs. 180 lagcha. Kun size herna chahanuhuncha?',
+            'Namaste! Puffer jacket Rs. 2,450 ho. Balkumari delivery Rs. 180. Kun size herne?',
           billUpdate: {
             item: 'Puffer Jacket',
             itemPrice: 2450,
-            delivery: 'Balkumari (Outside Ring Road)',
+            delivery: 'Balkumari',
             deliveryPrice: 180,
           },
         },
@@ -57,16 +57,16 @@ export const en = {
           id: 'size',
           buyer: 'M size cha?',
           reply:
-            'Hajur, M size stock ma cha. Order confirm garne ho bhane tapai ko naam ra phone number pathaidinu na.',
+            'Hajur, M size cha. Order garnu huncha bhane naam ra phone pathaidinu na.',
           billUpdate: {
-            variant: 'Size M (In stock)',
+            variant: 'Size M',
           },
         },
         {
           id: 'order',
           buyer: 'Huncha, order garidinu. Sita, 9841002233',
           reply:
-            'Dhanyabad Sita ji! Order note bhayo (Total Rs. 2,630). eSewa/Khalti/Fonepay screenshot pathayepachi hami verify garchhau.',
+            'Dhanyabad Sita ji! Total Rs. 2,630. eSewa/Khalti/Fonepay screenshot pathaunu hola.',
           billUpdate: {
             buyer: 'Sita · 9841002233',
             ready: true,
@@ -74,46 +74,97 @@ export const en = {
         },
       ],
     },
-    plate: {
-      heading: "You already sell in DMs. Here's what we take off your plate",
-      cta: 'Book a demo',
-      items: [
+    howItWorks: {
+      heading: 'How it works',
+      subtitle: 'Connect your page once, and turn messy DM threads into packable orders.',
+      steps: [
         {
-          id: 'price',
-          title: 'Answer price questions',
-          desc: 'Replies in seconds with exact item prices and delivery fees from your catalog.',
+          step: '01',
+          title: 'Connect page & catalog',
+          desc: 'Link your Instagram or Facebook page, add products, floor prices, and delivery zones.',
+          previewTitle: 'Setup Checklist',
+          previewItems: ['Instagram Business connected', '14 products · Floor price set', 'Inside / Outside Ring Road'],
         },
         {
-          id: 'address',
-          title: 'Collect delivery address',
-          desc: 'Asks for buyer name, phone, and nearest landmark before you pack.',
+          step: '02',
+          title: 'AI replies & drafts the order',
+          desc: 'Answers price and stock questions in Romanized Nepali and collects phone and landmark.',
+          previewTitle: 'DM → Order #1042',
+          previewItems: ['Buyer: "M size cha?"', 'AI: "Hajur, Rs. 2,450"', 'Landmark: Balkumari Chowk'],
         },
         {
-          id: 'orders',
-          title: 'Track orders',
-          desc: 'Turns messy DM threads into clean order cards from browsing to confirmed.',
-        },
-        {
-          id: 'screenshots',
-          title: 'Check payment screenshots',
-          desc: 'Reads amount and transaction ID, and flags duplicates so you verify in your bank app.',
-        },
-        {
-          id: 'takeover',
-          title: 'Hand chats to you',
-          desc: 'Pause the AI anytime or step in automatically when a buyer bargains below your floor price.',
-        },
-        {
-          id: 'stock',
-          title: 'Keep stock updated',
-          desc: 'Shows available sizes and colors so you do not promise sold-out items.',
+          step: '03',
+          title: 'Check payment & dispatch',
+          desc: 'Review the extracted receipt amount against your bank app, confirm, and hand to the rider.',
+          previewTitle: 'Payment Review',
+          previewItems: ['Extracted: Rs. 2,630', 'Ref: ESW-88412 · Unique', 'Confirm in your bank app'],
         },
       ],
     },
+    features: {
+      heading: 'What it does',
+      subtitle: 'Everything your shop needs to reply fast and pack accurately in one place.',
+      comingSoon: 'Coming soon',
+      items: [
+        {
+          id: 'inbox',
+          title: 'Unified DM inbox',
+          desc: 'Instagram and Messenger threads sorted by urgency, with AI and manual replies clearly marked.',
+          soon: false,
+        },
+        {
+          id: 'orders',
+          title: 'Order board',
+          desc: 'Track orders from browsing to confirmed, with one-tap copy of buyer phone and landmark.',
+          soon: false,
+        },
+        {
+          id: 'payments',
+          title: 'Payment screenshot check',
+          desc: 'Reads amount and transaction ID and flags duplicates so you verify in your bank app.',
+          soon: false,
+        },
+        {
+          id: 'catalog',
+          title: 'Catalog & delivery zones',
+          desc: 'Manage variants, stock counts, discount floor prices, and Ring Road or district fees.',
+          soon: false,
+        },
+        {
+          id: 'staff',
+          title: 'Staff access',
+          desc: 'Invite packing or support staff with separate permissions.',
+          soon: true,
+        },
+        {
+          id: 'reports',
+          title: 'Daily reports',
+          desc: 'Daily order totals, top-asked items, and delivery zone breakdowns.',
+          soon: true,
+        },
+      ],
+    },
+    control: {
+      heading: 'You stay in control',
+      subtitle: 'Suspicious payment screenshots are flagged for you, and you can pause AI on any chat in one tap.',
+      receiptCardTitle: 'Payment Screenshot Check',
+      sampleLabel: 'Sample',
+      receiptBadge: 'Reused screenshot',
+      receiptAmount: 'Rs. 2,630',
+      receiptRef: 'Ref: ESW-449102',
+      receiptReason: 'Already submitted on Order #1019 (2 days ago). Always confirm in your bank or wallet app.',
+      receiptWallet: 'eSewa / Khalti / Fonepay',
+      toggleCardTitle: 'Instant AI Takeover',
+      toggleActiveLabel: 'AI Auto-Reply: Active',
+      togglePausedLabel: 'AI Paused — Seller Takeover',
+      toggleHint: 'Tap to pause AI when a buyer bargains or needs a personal reply.',
+      sampleBuyerMsg: 'Dai, Rs. 2,100 ma milcha? Regular customer ho.',
+      sampleAiMsg: 'AI reply: Floor price is Rs. 2,300 — handing over to seller.',
+      sampleSellerMsg: 'Seller (You): Namaste! Last Rs. 2,250 samma milaidinchu.',
+    },
     tabs: {
-      heading: 'See it work for your shop',
-      subtitle:
-        'Pick your shop category to see how NepaliLingo handles real buyer questions and order details.',
+      heading: 'Built for your kind of shop',
+      subtitle: 'Pick a shop category to see how NepaliLingo handles real buyer questions.',
       badgeSuffix: 'shops',
       items: [
         {
@@ -196,120 +247,33 @@ export const en = {
         },
       ],
     },
-    features: {
-      heading: 'One place for every customer conversation',
-      subtitle:
-        'Everything your shop needs to reply fast, pack accurately, and review payments — without switching apps.',
-      comingSoon: 'Coming soon',
-      items: [
-        {
-          id: 'inbox',
-          title: 'Inbox',
-          desc: 'Instagram and Messenger DMs sorted by urgency, with AI and manual replies clearly marked.',
-          soon: false,
-        },
-        {
-          id: 'orders',
-          title: 'Order board',
-          desc: 'Filterable orders from browsing to confirmed, with one-tap copy for rider dispatch.',
-          soon: false,
-        },
-        {
-          id: 'payments',
-          title: 'Payment review',
-          desc: 'Receipt screenshot next to extracted amount and ID, with duplicate warnings.',
-          soon: false,
-        },
-        {
-          id: 'catalog',
-          title: 'Catalog',
-          desc: 'Products, variants, stock counts, and your minimum floor price for discounts.',
-          soon: false,
-        },
-        {
-          id: 'zones',
-          title: 'Delivery zones',
-          desc: 'Inside Ring Road, outside Ring Road, and district courier rates with landmark hints.',
-          soon: false,
-        },
-        {
-          id: 'takeover',
-          title: 'AI takeover',
-          desc: 'Pause or resume AI on any thread in one tap. Sending a manual reply pauses AI automatically.',
-          soon: false,
-        },
-        {
-          id: 'staff',
-          title: 'Staff access',
-          desc: 'Invite packing or support staff with separate permissions.',
-          soon: true,
-        },
-        {
-          id: 'reports',
-          title: 'Reports',
-          desc: 'Daily sales totals, top-asked items, and delivery zone breakdowns.',
-          soon: true,
-        },
-      ],
-    },
-    phoneEdge: {
-      heading: 'Run your shop from your phone',
-      subtitle:
-        'Built for sellers who pack parcels with one hand and check DMs with the other.',
-      leftTitle: 'Check orders while you pack',
-      leftDesc:
-        'See which buyers are waiting for a reply, which screenshots need your bank check, and which orders are ready for the rider — all on a 360px phone screen.',
-      cta: 'Book a demo',
-      panelHeader: 'Shop Overview',
-      sampleBadge: 'Sample data',
-      stats: [
-        { label: 'Orders today', value: '18' },
-        { label: 'Chats handled', value: '42' },
-        { label: 'Pending reviews', value: '3' },
-      ],
-    },
-    whoItsFor: {
-      heading: "Who it's for",
-      subtitle: 'Built for independent Nepali shops selling through Instagram and Facebook DMs.',
-    },
-    why: {
-      heading: 'Why NepaliLingo',
-      image: '/images/shops/seller-phone.webp',
-      alt: 'Nepali shop owner holding a smartphone in front of packed orders',
-      points: [
-        'Set up around your products, variants, and floor prices',
-        'Understands Romanized Nepali, Devanagari, and English',
-        'You can take over any conversation anytime',
-        "Built for Nepal's delivery zones and landmarks",
-        'Works cleanly on your phone — no desktop required',
-      ],
-    },
     faq: {
       heading: 'Frequently asked questions',
+      subtitle: 'Clear answers on setup, pricing, payments, and how your buyers chat.',
       items: [
         {
+          q: 'What does it cost?',
+          a: 'Pricing is currently being set together with our pilot sellers. Book a demo to join the early pilot and lock in pilot terms.',
+        },
+        {
+          q: 'What account does a seller need?',
+          a: 'You need an Instagram Business or Creator account (or a Facebook Page) so you can connect your DM inbox. Your buyers do not need any special account.',
+        },
+        {
           q: 'Does my buyer need to install an app?',
-          a: 'No. Your buyers keep messaging you on Instagram or Facebook Messenger as usual. They never install or sign up for anything.',
+          a: 'No. Buyers message you on Instagram or Facebook Messenger as usual. They never install or sign up for anything.',
         },
         {
           q: 'Can the AI give discounts on its own?',
-          a: 'No. You set a discount toggle and a minimum floor price for each product. If a buyer bargains below your floor price, the chat is handed directly to you.',
+          a: 'No. You set a discount toggle and a minimum floor price for each product. Bargaining below your floor price is handed directly to you.',
         },
         {
           q: 'Is payment verification guaranteed?',
-          a: 'No. NepaliLingo reads payment screenshots (eSewa, Khalti, Fonepay, or bank transfer), extracts the amount and transaction ID, and flags duplicates or mismatches. You always confirm the money in your own bank or wallet app before dispatching.',
-        },
-        {
-          q: 'What languages does it reply in?',
-          a: 'It understands and replies in Romanized Nepali, Devanagari, and English — matching how your buyer writes.',
+          a: 'No. NepaliLingo reads payment screenshots (eSewa, Khalti, Fonepay, or bank transfer) and flags duplicates or mismatches. You always confirm money in your own bank or wallet app.',
         },
         {
           q: 'How do I take over a chat myself?',
-          a: 'Tap Pause AI in any thread, or simply send a manual reply. Sending a message yourself automatically pauses AI for that buyer until you resume it.',
-        },
-        {
-          q: 'How long does setup take?',
-          a: 'You connect your page, add your products and delivery zones, and test it on sample DMs. Pricing is currently being set together with pilot sellers.',
+          a: 'Tap Pause AI in any thread, or simply send a manual reply. Sending a message yourself pauses AI for that buyer until you resume it.',
         },
       ],
     },
@@ -356,17 +320,6 @@ export const en = {
       privacy: 'Privacy Policy',
       dataDeletion: 'Data Deletion',
       copyright: '© 2026 NepaliLingo. Frontend preview.',
-    },
-    channels: {
-      heading: 'All your DMs, one place',
-      subtitle: 'Connect your Instagram and Facebook pages. NepaliLingo handles every buyer conversation automatically.',
-      channels: [
-        { id: 'instagram', label: 'Instagram' },
-        { id: 'messenger', label: 'Messenger' },
-        { id: 'whatsapp', label: 'WhatsApp' },
-        { id: 'facebook', label: 'Facebook' },
-      ],
-      center: 'NepaliLingo',
     },
     legal: {
       notice: 'Draft placeholder — requires legal review before launch.',

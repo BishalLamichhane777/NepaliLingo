@@ -2,17 +2,25 @@
 @import "./styles/tokens.css";
 
 @theme {
-  --color-brand-white: #FFFFFF;
-  --color-brand-mint: #E3FBD3;
-  --color-brand-green: #86E45A;
-  --color-brand-green-hover: #74D647;
-  --color-brand-deep: #0B2B20;
-  --color-brand-chat: #0B7A2E;
-  --color-brand-sage: #EAEFEC;
-  --color-brand-text: #111512;
-  --color-brand-muted: #4A544E;
-  --color-brand-border: #DCE4DF;
-  --color-brand-border-strong: #C2CEC7;
+  /* Role-based design tokens */
+  --color-surface: #FFFFFF;
+  --color-surface-tint: #F5F8FC;
+  --color-surface-mist: #EAF1FA;
+  --color-surface-aqua: #E4F6F5;
+  --color-surface-dark: #0E1F3D;
+
+  --color-primary: #2F5FD0;
+  --color-primary-end: #0F7C8C;
+  --color-accent: #7FE0D4;
+
+  --color-ink-primary: #101828;
+  --color-ink-secondary: #4A5568;
+  --color-line: #DCE5F0;
+  --color-line-strong: #C2D0E3;
+
+  --color-status-confirmed: #1D7455;
+  --color-status-attention: #D97706;
+  --color-status-warning: #B91C1C;
 
   /* Parchi tokens preserved for /styleguide */
   --color-paper: #FAFBF7;
@@ -32,15 +40,15 @@
   --color-confirmed-tint: rgba(29, 116, 85, 0.09);
 
   --font-sans: 'DM Sans', 'Mukta', sans-serif;
-  --font-display: 'Plus Jakarta Sans', 'Mukta', sans-serif;
-  --font-body: 'Inter', 'Mukta', sans-serif;
+  --font-display: 'DM Sans', 'Mukta', sans-serif;
+  --font-body: 'DM Sans', 'Mukta', sans-serif;
 }
 
 @layer base {
   html {
-    background-color: var(--color-white);
+    background-color: var(--color-surface);
     color: var(--color-text);
-    font-family: var(--font-body);
+    font-family: var(--font-sans);
     font-size: 16px;
     line-height: 1.5;
     scroll-behavior: smooth;
@@ -51,21 +59,9 @@
   body {
     margin: 0;
     min-height: 100vh;
-    background-color: var(--color-white);
+    background-color: var(--color-surface);
     color: var(--color-text);
     overflow-x: hidden;
-  }
-
-  /* Headings use Plus Jakarta Sans (display role) */
-  h1, h2, h3, h4, h5, h6 {
-    font-family: var(--font-display);
-  }
-
-  /* Nav, buttons, labels, badges, inputs use DM Sans (UI role) */
-  button, input, select, textarea, label,
-  nav, [role="navigation"],
-  .font-ui {
-    font-family: var(--font-ui);
   }
 
   a:focus-visible,
@@ -74,7 +70,7 @@
   select:focus-visible,
   textarea:focus-visible,
   [tabindex]:focus-visible {
-    outline: 2px solid var(--color-chat-green);
+    outline: 2px solid var(--color-primary);
     outline-offset: 2px;
   }
 
@@ -94,28 +90,21 @@
 }
 
 .saas-card {
-  background-color: var(--color-white);
+  background-color: var(--color-surface);
   border: 1px solid var(--color-border);
   border-radius: 10px;
   box-shadow: var(--shadow-card);
 }
 
+.bg-primary-gradient {
+  background-image: var(--gradient-primary);
+}
+
+.bg-hero-fade {
+  background: linear-gradient(180deg, #EAF1FA 0%, #E4F6F5 45%, #FFFFFF 100%);
+}
+
 .touch-target {
   min-height: 44px;
   min-width: 44px;
-}
-
-/* Navbar dropdown entrance */
-@keyframes nav-dropdown-in {
-  from { opacity: 0; transform: translateX(-50%) scale(0.96); }
-  to   { opacity: 1; transform: translateX(-50%) scale(1); }
-}
-.nav-dropdown-enter {
-  animation: nav-dropdown-in 150ms cubic-bezier(0.22, 1, 0.36, 1) both;
-}
-
-/* Channels hub center ring pulse */
-@keyframes hub-ring {
-  0%, 100% { opacity: 0.5; transform: scale(1); }
-  50%       { opacity: 0;   transform: scale(1.18); }
 }

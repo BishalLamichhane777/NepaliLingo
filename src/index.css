@@ -4,19 +4,19 @@
 @theme {
   /* Role-based design tokens */
   --color-surface: #FFFFFF;
-  --color-surface-tint: #F5F8FC;
-  --color-surface-mist: #EAF1FA;
-  --color-surface-aqua: #E4F6F5;
-  --color-surface-dark: #0E1F3D;
+  --color-surface-tint: #F0FDFA;
+  --color-surface-mist: #CCFBF1;
+  --color-surface-aqua: #F0FDFA;
+  --color-surface-dark: #172554;
 
-  --color-primary: #2F5FD0;
-  --color-primary-end: #0F7C8C;
-  --color-accent: #7FE0D4;
+  --color-primary: #0D9488;
+  --color-primary-end: #0D9488;
+  --color-accent: #5EEAD4;
 
-  --color-ink-primary: #101828;
-  --color-ink-secondary: #4A5568;
-  --color-line: #DCE5F0;
-  --color-line-strong: #C2D0E3;
+  --color-ink-primary: #1E293B;
+  --color-ink-secondary: #64748B;
+  --color-line: #E2E8F0;
+  --color-line-strong: #CBD5E1;
 
   --color-status-confirmed: #1D7455;
   --color-status-attention: #D97706;
@@ -97,11 +97,23 @@
 }
 
 .bg-primary-gradient {
-  background-image: var(--gradient-primary);
+  background-color: var(--color-primary);
 }
 
 .bg-hero-fade {
-  background: linear-gradient(180deg, #EAF1FA 0%, #E4F6F5 45%, #FFFFFF 100%);
+  background: linear-gradient(180deg, #FFFFFF 0%, #F0FDFA 100%);
+}
+
+.bg-hero-dark {
+  background-color: #050E1A;
+  background-image:
+    radial-gradient(ellipse 75% 55% at 12% 48%, rgba(13, 148, 136, 0.36) 0%, transparent 65%),
+    radial-gradient(ellipse 70% 60% at 90% 58%, rgba(13, 148, 136, 0.32) 0%, transparent 65%),
+    linear-gradient(180deg, #040B14 0%, #071A28 55%, #050F1A 100%);
+}
+
+.bg-ai-assistant {
+  background: linear-gradient(135deg, #F0FDFA 0%, #CCFBF1 100%);
 }
 
 .touch-target {

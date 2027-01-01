@@ -1,12 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
-  <rect width="512" height="512" rx="80" fill="#F2F2F2"/>
-  <rect x="48" y="130" width="416" height="300" rx="8" fill="#F2F2F2" stroke="#E0E0E0" stroke-width="4"/>
-  <!-- envelope sides -->
-  <polygon points="48,130 256,295 464,130" fill="#D44638"/>
-  <rect x="48" y="130" width="416" height="252" rx="0" fill="none"/>
-  <!-- flap shadows -->
-  <polygon points="48,130 48,382 180,256" fill="#C5312A"/>
-  <polygon points="464,130 464,382 332,256" fill="#C5312A"/>
-  <!-- red flap top -->
-  <polygon points="48,130 256,295 464,130 464,138 256,303 48,138" fill="#D44638"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+  <path fill="#4285F4" d="M2 6.8v10.4c0 .99.81 1.8 1.8 1.8h2.6v-6.9L2 8.7V6.8z"/>
+  <path fill="#34A853" d="M17.6 19h2.6c.99 0 1.8-.81 1.8-1.8V6.8l-4.4 5.3V19z"/>
+  <path fill="#FBBC04" d="M17.6 5.6v6.5L22 8.7V6.8c0-1.49-1.7-2.34-2.89-1.44L17.6 5.6z"/>
+  <path fill="#EA4335" d="M6.4 12.1V5.6l5.6 4.2 5.6-4.2v6.5L12 16.3l-5.6-4.2z"/>
+  <path fill="#C5221F" d="M2 6.8v1.9l4.4 3.4V5.6L4.89 4.46C3.7 3.56 2 4.41 2 6.8z"/>
 </svg>

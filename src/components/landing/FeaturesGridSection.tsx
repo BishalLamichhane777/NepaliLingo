@@ -40,7 +40,7 @@ function FeatureScreenWindow({
   animKey,
 }: FeatureScreenWindowProps) {
   return (
-    <div className="overflow-hidden rounded-xl border border-line-strong bg-surface shadow-[0_12px_32px_rgba(14,31,61,0.08)]">
+    <div className="overflow-hidden rounded-xl border border-line-strong bg-surface shadow-[0_12px_32px_rgba(23,37,84,0.08)]">
       {/* Plain App Window Top Bar */}
       <div className="flex items-center justify-between gap-2 border-b border-line bg-surface-tint px-4 py-3">
         <div className="flex items-center gap-2">

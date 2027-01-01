@@ -23,7 +23,8 @@ export const en = {
     hero: {
       pill1: 'Made for Nepali sellers',
       pill2: 'Instagram + Messenger',
-      title: "Turn your DMs into orders, even while you're busy",
+      title: 'Turn your DMs into orders,',
+      titleAccent: "even while you're busy.",
       subtitle:
         'Replies in Romanized Nepali, fills the order slip, and flags payment screenshots for your review.',
       primaryCta: 'Book a demo',

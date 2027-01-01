@@ -9,7 +9,7 @@ export function SectionHeading({
   subtitle,
   tone = 'light',
 }: SectionHeadingProps) {
-  const titleColor = tone === 'dark' ? 'text-white' : 'text-ink-primary';
+  const titleColor = tone === 'dark' ? 'text-white' : 'text-surface-dark';
   const subtitleColor = tone === 'dark' ? 'text-accent' : 'text-ink-secondary';
 
   return (

@@ -1,20 +1,20 @@
 :root {
-  /* Calm Bluish-Teal Role Tokens */
+  /* BizPilot / NepaliLingo Brand Color System */
   --color-surface: #FFFFFF;
-  --color-surface-tint: #F5F8FC;
-  --color-surface-mist: #EAF1FA;
-  --color-surface-aqua: #E4F6F5;
-  --color-surface-dark: #0E1F3D;
+  --color-surface-tint: #F0FDFA;
+  --color-surface-mist: #CCFBF1;
+  --color-surface-aqua: #F0FDFA;
+  --color-surface-dark: #172554;
 
-  --color-primary: #2F5FD0;
-  --color-primary-end: #0F7C8C;
-  --gradient-primary: linear-gradient(135deg, #2F5FD0 0%, #0F7C8C 100%);
-  --color-accent: #7FE0D4;
+  --color-primary: #0D9488;
+  --color-primary-end: #0D9488;
+  --gradient-primary: none;
+  --color-accent: #5EEAD4;
 
-  --color-text: #101828;
-  --color-text-muted: #4A5568;
-  --color-border: #DCE5F0;
-  --color-border-strong: #C2D0E3;
+  --color-text: #1E293B;
+  --color-text-muted: #64748B;
+  --color-border: #E2E8F0;
+  --color-border-strong: #CBD5E1;
 
   /* Status tokens (green reserved exclusively for confirmed status) */
   --color-status-confirmed: #1D7455;

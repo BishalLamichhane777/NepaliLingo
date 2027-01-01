@@ -1,7 +1,8 @@
 import { useEffect, useRef, useState } from 'react';
 import { Link, useLocation } from 'react-router-dom';
-import { ChevronDown, Menu, MessageSquare, X } from 'lucide-react';
+import { ChevronDown, Menu, X } from 'lucide-react';
 import { useI18n } from '../../i18n/I18nContext';
+import { BrandMark } from '../common/BrandMark';
 
 interface LandingNavbarProps {
   onSelectShopTab?: (tabId: string) => void;
@@ -104,21 +105,15 @@ export function LandingNavbar({ onSelectShopTab }: LandingNavbarProps) {
         onMouseLeave={() => setIsNavHovered(false)}
         className={[
           'pointer-events-auto relative w-full flex flex-col rounded-[9999px]',
-          'border border-line bg-white/95 backdrop-blur-xl',
+          'border border-line bg-white',
           'transition-[max-width,box-shadow,padding] duration-[360ms] ease-[cubic-bezier(0.22,1,0.36,1)] will-change-[max-width]',
           // Mobile: allow grow for the drawer (rounded-3xl when open)
           mobileOpen ? 'rounded-3xl' : 'rounded-full',
           isCompact
-            ? 'max-w-4xl shadow-[0_14px_44px_rgba(14,31,61,0.16)]'
-            : 'max-w-6xl shadow-[0_12px_36px_rgba(14,31,61,0.10)]',
+            ? 'max-w-4xl shadow-[0_14px_44px_rgba(23,37,84,0.14)]'
+            : 'max-w-6xl shadow-[0_12px_36px_rgba(23,37,84,0.08)]',
         ].join(' ')}
       >
-        {/* Soft aqua/mist glow blobs (purely decorative) */}
-        <span aria-hidden="true" className="pointer-events-none absolute inset-0 rounded-[inherit] overflow-hidden">
-          <span className="absolute -left-8 -bottom-10 w-28 h-28 rounded-full bg-surface-aqua/70 blur-2xl" />
-          <span className="absolute -right-8 -top-10 w-32 h-28 rounded-full bg-surface-mist/80 blur-2xl" />
-        </span>
-
         {/* ── Top bar (always visible) ──────────────────────────── */}
         <div
           className={[
@@ -130,23 +125,14 @@ export function LandingNavbar({ onSelectShopTab }: LandingNavbarProps) {
           {/* Logo */}
           <a
             href="#top"
-            className="relative z-10 inline-flex shrink-0 items-center gap-2 font-bold text-ink-primary hover:opacity-90 transition-opacity"
+            className="relative z-10 inline-flex shrink-0 items-center gap-2 font-bold text-surface-dark hover:opacity-90 transition-opacity"
           >
-            <span
+            <BrandMark
               className={[
-                'bg-primary-gradient inline-flex items-center justify-center rounded-full text-white',
                 'transition-all duration-[360ms] ease-[cubic-bezier(0.22,1,0.36,1)]',
                 isCompact ? 'h-7 w-7' : 'h-9 w-9',
               ].join(' ')}
-            >
-              <MessageSquare
-                className={[
-                  'transition-all duration-[360ms]',
-                  isCompact ? 'h-3.5 w-3.5' : 'h-4 w-4',
-                ].join(' ')}
-                aria-hidden="true"
-              />
-            </span>
+            />
             <span
               className={[
                 'tracking-tight font-display transition-all duration-[360ms] ease-[cubic-bezier(0.22,1,0.36,1)]',
@@ -161,7 +147,7 @@ export function LandingNavbar({ onSelectShopTab }: LandingNavbarProps) {
           <nav
             aria-label="Primary"
             className={[
-              'relative z-10 hidden lg:flex items-center font-medium text-ink-primary',
+              'relative z-10 hidden lg:flex items-center font-medium text-surface-dark',
               'transition-[gap,font-size] duration-[360ms] ease-[cubic-bezier(0.22,1,0.36,1)]',
               isCompact ? 'gap-4 text-[13px]' : 'gap-5 text-sm',
             ].join(' ')}
@@ -208,7 +194,7 @@ export function LandingNavbar({ onSelectShopTab }: LandingNavbarProps) {
               {dropdownOpen && (
                 <div
                   role="menu"
-                  className="absolute left-1/2 -translate-x-1/2 top-full mt-3 w-56 rounded-2xl border border-line bg-white/98 backdrop-blur-xl shadow-[0_18px_45px_rgba(14,31,61,0.14)] p-1.5 z-50 nav-dropdown-enter"
+                  className="absolute left-1/2 -translate-x-1/2 top-full mt-3 w-56 rounded-2xl border border-line bg-white shadow-[0_18px_45px_rgba(23,37,84,0.12)] p-1.5 z-50 nav-dropdown-enter"
                 >
                   {shopTabs.map((item) => (
                     <button
@@ -216,7 +202,7 @@ export function LandingNavbar({ onSelectShopTab }: LandingNavbarProps) {
                       type="button"
                       role="menuitem"
                       onClick={() => handleShopClick(item.id)}
-                      className="flex w-full items-center rounded-xl px-3 py-2.5 text-left text-sm font-medium text-ink-primary hover:bg-surface-aqua/70 transition-colors cursor-pointer"
+                      className="flex w-full items-center rounded-xl px-3 py-2.5 text-left text-sm font-medium text-surface-dark hover:bg-surface-tint hover:text-primary transition-colors cursor-pointer"
                     >
                       {item.label}
                     </button>

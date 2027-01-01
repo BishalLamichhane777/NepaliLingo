@@ -10,12 +10,12 @@ export function ControlSection() {
   const [aiPaused, setAiPaused] = useState(false);
 
   return (
-    <Section className="bg-surface-dark text-white">
-      <SectionHeading title={c.heading} subtitle={c.subtitle} tone="dark" />
+    <Section className="bg-ai-assistant text-surface-dark">
+      <SectionHeading title={c.heading} subtitle={c.subtitle} tone="light" />
 
       <div className="grid grid-cols-1 gap-4 md:gap-6 lg:grid-cols-2">
         {/* Card 1: Reused Payment Screenshot Flag */}
-        <div className="rounded-xl border border-white/15 bg-surface p-6 text-ink-primary">
+        <div className="rounded-xl border border-line bg-surface p-6 text-ink-primary shadow-[var(--shadow-card)]">
           <div className="flex flex-wrap items-center justify-between gap-2 border-b border-line pb-4">
             <div className="flex items-center gap-2">
               <Receipt className="h-4 w-4 text-primary" aria-hidden="true" />
@@ -53,7 +53,7 @@ export function ControlSection() {
         </div>
 
         {/* Card 2: Working Pause AI Toggle */}
-        <div className="rounded-xl border border-white/15 bg-surface p-6 text-ink-primary">
+        <div className="rounded-xl border border-line bg-surface p-6 text-ink-primary shadow-[var(--shadow-card)]">
           <div className="flex flex-wrap items-center justify-between gap-4 border-b border-line pb-4">
             <div>
               <h3 className="text-base font-bold text-ink-primary">{c.toggleCardTitle}</h3>
